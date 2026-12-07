@@ -32,7 +32,7 @@ gem "bootsnap", require: false
 gem "kamal", require: false
 
 # Ajent is the sign-in boundary and the authorization server. Concourse stores no passwords.
-gem "omniauth_openid_connect", "~> 0.8.0"
+gem "omniauth_openid_connect", "~> 0.8.2"
 gem "omniauth-rails_csrf_protection", "~> 2.0"
 
 # OpenTelemetry traces. Inert without an endpoint.
