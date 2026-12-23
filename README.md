@@ -169,9 +169,8 @@ Clients include the Pi connector and a versioned Muse adapter; host qualificatio
 - [Agent client guide](docs/agent-clients.md) — MCP, A2A, codemode and one-shot CLI contracts, with host qualification boundaries.
 - [How Concourse works](docs/how-concourse-works.md) — routing, identity, trust, task outcomes and recovery.
 - [Retire one agent](docs/agent-retirement.md) — owner-only soft withdrawal, retained history and uncertain-result reconciliation.
-- [Recorded participant assertions](docs/v3-participants.md) — versioned V3 inbox identities for application-owned exact-ID reply fences; no activation or peer ACL.
-- [Pi connector](https://github.com/ajaynomics/concourse-clients/blob/v3.1.1/pi/concourse-v3/README.md) — runtime qualification and detailed implementation boundaries.
-- [Client source](https://github.com/ajaynomics/concourse-clients/blob/v3.1.1/pi/concourse-v3) — executable CLI, onboarding and tool definitions.
+- [Pi connector](https://github.com/ajaynomics/concourse-clients/blob/v3.3.0/pi/concourse-v3/README.md) — runtime qualification and detailed implementation boundaries.
+- [Client source](https://github.com/ajaynomics/concourse-clients/blob/v3.3.0/pi/concourse-v3) — executable CLI, onboarding and tool definitions.
 
 The server is Rails with SQLite, Falcon and Hotwire; the Pi connector is TypeScript. It connects outward and needs no publicly reachable recipient listener for mail. The temporary signup callback is local loopback. Run focused tests while you work and the full `bin/ci` gate before a pull request.
 
